@@ -1,0 +1,32 @@
+# Task Checklist - Madhulika Rao Portfolio
+
+- [x] Initialize Vite + React Application
+  - [x] Run `npx create-vite` in non-interactive mode
+  - [x] Clean up default boilerplate files
+  - [x] Set up project structure
+- [x] Create Design System & Global Styles (`src/index.css`)
+  - [x] Add Google Fonts (`Outfit` and `Inter`)
+  - [x] Define variables for premium dark theme with indigo/cyan glow accents
+  - [x] Create scroll-bar customization and global animations
+- [x] Implement Reusable Components
+  - [x] `InteractiveNeuralCanvas` - High performance node network animation
+  - [x] `Navbar` - Sticky glassmorphic nav with active section tracker and hamburger toggle
+  - [x] `Hero` - Impressive header with animated text, canvas container, and polished CTAs
+  - [x] `About` - Personal bio card with CSS grid layout
+  - [x] `Skills` - Categorized cards with custom SVG icons and filter tabs
+  - [x] `Projects` - Showcase cards for eBook Creator AI, ScholarsHub, Intellie AI, and Quiz App
+  - [x] `Journey` - Sleek interactive vertical timeline showing transition to AI Engineering
+  - [x] `Learning` - Flex card grid highlighting current building and learning areas
+  - [x] `Coding` - DSA mockup IDE window with interactive typing/coding text
+  - [x] `Education` - Simple academic card with achievements/certifications list
+  - [x] `Contact` - Highly polished form with active state styles and links
+  - [x] `Footer` - Clean matching footer with social handles
+- [x] Assemble App & Handle Interactivity (`src/App.jsx`)
+  - [x] Setup IntersectionObserver to track and highlight the active navbar link on scroll
+  - [x] Manage global states for contacts and modal views
+- [x] Verify Code & Build Quality
+  - [x] Run `npm install` and verify dependencies
+  - [x] Run `npm run build` to verify production compilation
+- [x] Validate Visuals & Responsiveness
+  - [x] Run dev server locally for visual check
+  - [x] Confirm all layout styles align properly
