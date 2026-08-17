@@ -12,7 +12,7 @@ export default function Projects() {
         'Drag-and-drop chapter restructuring using @dnd-kit',
         'Cover image upload pipelines (Multer) & PDF/Docx export scripts'
       ],
-      demoLink: 'http://localhost:5178/',
+      demoLink: 'e-book-opal.vercel.app/',
       githubLink: 'https://github.com/madhulika7863/eBook',
       isNew: true
     },
@@ -42,7 +42,7 @@ export default function Projects() {
         'Vector memory buffer using ChromaDB for persistent query contexts',
         'FastAPI backend communicating with a sleek glassmorphic React frontend'
       ],
-      demoLink: '#', // Placeholder
+      demoLink: 'https://intelliview-ai-7rm9.onrender.com',
       githubLink: 'https://github.com/madhulika7863',
       isNew: true
     },
@@ -76,12 +76,12 @@ export default function Projects() {
             {project.isNew && (
               <span className="project-badge">Featured AI</span>
             )}
-            
+
             <div className="project-content-wrapper">
               <h3 className="project-title">{project.title}</h3>
               <span className="project-subtitle">{project.subtitle}</span>
               <p className="project-desc">{project.desc}</p>
-              
+
               <div className="project-tech-tags">
                 {project.tech.map((t, idx) => (
                   <span key={idx} className="tech-tag">{t}</span>
@@ -114,7 +114,7 @@ export default function Projects() {
                     Demo Comming Soon
                   </button>
                 )}
-                
+
                 <a href={project.githubLink} target="_blank" rel="noopener noreferrer" className="btn btn-secondary btn-card">
                   GitHub
                   <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
@@ -128,10 +128,10 @@ export default function Projects() {
       </div>
 
       <div className="projects-footer">
-        <a 
-          href="https://github.com/madhulika7863" 
-          target="_blank" 
-          rel="noopener noreferrer" 
+        <a
+          href="https://github.com/madhulika7863"
+          target="_blank"
+          rel="noopener noreferrer"
           className="btn btn-cyan btn-explore"
         >
           Explore All Projects on GitHub
