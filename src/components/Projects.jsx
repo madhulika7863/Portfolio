@@ -12,7 +12,7 @@ export default function Projects() {
         'Drag-and-drop chapter restructuring using @dnd-kit',
         'Cover image upload pipelines (Multer) & PDF/Docx export scripts'
       ],
-      demoLink: 'e-book-opal.vercel.app/',
+      demoLink: 'https://e-book-opal.vercel.app/',
       githubLink: 'https://github.com/madhulika7863/eBook',
       isNew: true
     },
