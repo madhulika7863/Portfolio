@@ -83,7 +83,7 @@ export default function Navbar() {
             className="btn btn-cyan mobile-resume-btn"
             onClick={(e) => {
               e.preventDefault();
-              handleNavClick('contact');
+              handleNavClick('resume');
             }}
           >
             Resume
@@ -97,7 +97,7 @@ export default function Navbar() {
             className="btn btn-cyan btn-sm"
             onClick={(e) => {
               e.preventDefault();
-              handleNavClick('contact'); // Scrolls to contact or resume section
+              handleNavClick('resume'); // Scrolls to contact or resume section
             }}
           >
             Resume

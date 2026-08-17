@@ -1,9 +1,9 @@
 export default function ResumeCTA() {
   // Easily replaceable Google Drive resume link or local path placeholder
-  const resumeUrl = 'https://drive.google.com/file/d/1_placeholder_madhulika_rao_resume/view?usp=sharing';
+  const resumeUrl = '/Madhulika_Rao_Resume.pdf';
 
   return (
-    <section className="resume-cta-section">
+    <section id="resume" className="resume-cta-section">
       <div className="resume-cta-container premium-card">
         <div className="resume-cta-glow"></div>
         <div className="resume-cta-content">
@@ -13,8 +13,7 @@ export default function ResumeCTA() {
           </p>
           <a 
             href={resumeUrl} 
-            target="_blank" 
-            rel="noopener noreferrer" 
+            download="Madhulika_Rao_Resume.pdf" 
             className="btn btn-primary btn-resume-download"
           >
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" className="download-icon">

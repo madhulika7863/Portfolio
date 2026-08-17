@@ -59,7 +59,7 @@ export default function Hero() {
             <button className="btn btn-secondary" onClick={() => scrollToSection('contact')}>
               Let's Connect
             </button>
-            <button className="btn btn-cyan" onClick={() => scrollToSection('contact')}>
+            <button className="btn btn-cyan" onClick={() => scrollToSection('resume')}>
               Download Resume
             </button>
           </div>
